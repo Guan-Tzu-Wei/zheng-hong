@@ -1,7 +1,6 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap");
-
 :root {
-  font-family: "DM Sans", "Noto Sans TC", system-ui, sans-serif;
+  font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", Arial,
+    system-ui, sans-serif;
   color: #17352a;
   background: #f2f5ee;
   font-synthesis: none;
@@ -137,10 +136,10 @@ a {
   border-radius: 0;
   color: var(--ink);
   background: transparent;
-  font-family: "Newsreader", serif;
-  font-size: 2.1rem;
-  font-weight: 500;
-  letter-spacing: -0.09em;
+  font-family: inherit;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: -0.06em;
 }
 
 .brand strong {
@@ -251,11 +250,11 @@ a {
 .hero h1 {
   max-width: 760px;
   margin: 0;
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: clamp(4.5rem, 7.8vw, 8.6rem);
-  font-weight: 400;
-  letter-spacing: -0.065em;
-  line-height: 0.82;
+  font-weight: 700;
+  letter-spacing: -0.075em;
+  line-height: 0.88;
 }
 
 .hero h1 span {
@@ -344,10 +343,10 @@ a {
 
 .monogram {
   color: var(--ink);
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: 3.2rem;
-  font-weight: 500;
-  letter-spacing: -0.08em;
+  font-weight: 700;
+  letter-spacing: -0.06em;
 }
 
 .pulse-ring {
@@ -538,11 +537,11 @@ a {
 .section-heading h2,
 .contact-band h2 {
   margin: 0;
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: clamp(2.6rem, 5vw, 5.4rem);
-  font-weight: 500;
-  letter-spacing: -0.045em;
-  line-height: 1;
+  font-weight: 700;
+  letter-spacing: -0.055em;
+  line-height: 1.05;
 }
 
 .about .eyebrow {
@@ -685,7 +684,7 @@ a {
 .research-card h3 {
   max-width: 250px;
   margin: 28px 0 14px;
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: clamp(1.55rem, 2vw, 2rem);
   font-weight: 600;
   letter-spacing: -0.04em;
@@ -805,7 +804,7 @@ a {
 
 .publication-count strong {
   color: var(--green);
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: 3rem;
   font-weight: 500;
 }
@@ -941,7 +940,7 @@ a {
 .publication-main h3 {
   max-width: 920px;
   margin: 0 0 10px;
-  font-family: "DM Sans", sans-serif;
+  font-family: inherit;
   font-size: clamp(1.05rem, 1.5vw, 1.35rem);
   font-weight: 600;
   letter-spacing: -0.025em;
@@ -959,9 +958,9 @@ a {
 
 .publication-venue {
   color: var(--green);
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: 0.95rem;
-  font-style: italic;
+  font-style: normal;
 }
 
 .publication-arrow {
@@ -1055,18 +1054,18 @@ a {
 
 .thesis-topline strong {
   color: var(--ink);
-  font-family: "Newsreader", serif;
+  font-family: inherit;
   font-size: 2.2rem;
-  font-weight: 400;
+  font-weight: 700;
 }
 
 .thesis-card h3 {
   max-width: 630px;
   margin: 0 0 8px;
-  font-family: "Newsreader", "Noto Serif TC", serif;
+  font-family: inherit;
   font-size: clamp(1.15rem, 1.6vw, 1.65rem);
   font-weight: 600;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.025em;
   line-height: 1.45;
 }
 
