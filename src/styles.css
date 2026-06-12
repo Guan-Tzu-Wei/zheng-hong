@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap");
 
 :root {
   font-family: "DM Sans", "Noto Sans TC", system-ui, sans-serif;
@@ -8,13 +8,13 @@
   text-rendering: optimizeLegibility;
   --ink: #17352a;
   --muted: #607068;
-  --paper: #f2f5ee;
-  --surface: #fbfdf8;
-  --surface-strong: #e8eee4;
+  --paper: #fafbf7;
+  --surface: #ffffff;
+  --surface-strong: #f1f5ee;
   --line: rgba(23, 53, 42, 0.16);
   --green: #0b7653;
   --green-bright: #26a474;
-  --lime: #c8ee5b;
+  --lime: #b8e51d;
   --deep-green: #092f25;
   --pointer-x: 50vw;
   --pointer-y: 30vh;
@@ -47,11 +47,7 @@ body {
   min-width: 320px;
   margin: 0;
   overflow-x: hidden;
-  background:
-    linear-gradient(rgba(23, 53, 42, 0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(23, 53, 42, 0.025) 1px, transparent 1px),
-    var(--paper);
-  background-size: 42px 42px;
+  background: var(--paper);
   color: var(--ink);
   transition:
     color 0.35s ease,
@@ -119,13 +115,13 @@ a {
   align-items: center;
   justify-content: space-between;
   width: min(100% - 48px, 1340px);
-  height: 76px;
-  margin: 14px auto 0;
-  padding: 0 20px;
-  border: 1px solid var(--line);
-  border-radius: 18px;
+  height: 72px;
+  margin: 0 auto;
+  padding: 0 2px;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
   background: color-mix(in srgb, var(--paper) 82%, transparent);
-  box-shadow: 0 14px 40px rgba(9, 47, 37, 0.06);
+  box-shadow: none;
   backdrop-filter: blur(18px);
 }
 
@@ -136,16 +132,15 @@ a {
 }
 
 .brand > span {
-  display: grid;
-  width: 38px;
-  height: 38px;
-  place-items: center;
-  border-radius: 50%;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  width: auto;
+  height: auto;
+  border-radius: 0;
+  color: var(--ink);
+  background: transparent;
+  font-family: "Newsreader", serif;
+  font-size: 2.1rem;
+  font-weight: 500;
+  letter-spacing: -0.09em;
 }
 
 .brand strong {
@@ -221,7 +216,7 @@ a {
 .hero {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.05fr) minmax(420px, 0.95fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(470px, 1.05fr);
   align-items: center;
   min-height: 100vh;
   padding: 140px max(7vw, 40px) 70px;
@@ -240,31 +235,8 @@ a {
   content: "";
 }
 
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  padding: 8px 13px;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  color: var(--muted);
-  background: color-mix(in srgb, var(--surface) 75%, transparent);
-  font-size: 0.75rem;
-  font-weight: 500;
-}
-
-.status-pill span {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--green-bright);
-  box-shadow: 0 0 0 5px rgba(38, 164, 116, 0.12);
-  animation: status-pulse 2s infinite;
-}
-
-.hero-kicker,
 .eyebrow {
-  margin: 42px 0 15px;
+  margin: 0 0 15px;
   color: var(--green);
   font-size: 0.72rem;
   font-weight: 700;
@@ -279,17 +251,16 @@ a {
 .hero h1 {
   max-width: 760px;
   margin: 0;
-  font-family: "Manrope", sans-serif;
-  font-size: clamp(4.4rem, 8.3vw, 9rem);
-  font-weight: 500;
-  letter-spacing: -0.085em;
-  line-height: 0.86;
+  font-family: "Newsreader", serif;
+  font-size: clamp(4.5rem, 7.8vw, 8.6rem);
+  font-weight: 400;
+  letter-spacing: -0.065em;
+  line-height: 0.82;
 }
 
 .hero h1 span {
   display: block;
-  color: transparent;
-  -webkit-text-stroke: 1.5px var(--green);
+  color: var(--ink);
 }
 
 .hero-summary {
@@ -316,15 +287,16 @@ a {
   min-height: 50px;
   padding: 0 22px;
   border: 1px solid var(--green);
-  border-radius: 999px;
-  color: #f7fff9;
-  background: var(--green);
+  border-radius: 0;
+  color: var(--deep-green);
+  background: var(--lime);
   font-size: 0.83rem;
   font-weight: 700;
   transition: 0.25s ease;
 }
 
 .primary-button:hover {
+  color: var(--lime);
   background: var(--deep-green);
   transform: translateY(-3px);
 }
@@ -349,7 +321,7 @@ a {
 
 .hero-visual {
   position: relative;
-  width: min(42vw, 600px);
+  width: min(46vw, 650px);
   aspect-ratio: 1;
   margin-left: auto;
 }
@@ -360,21 +332,19 @@ a {
   top: 50%;
   left: 50%;
   display: grid;
-  width: 180px;
-  height: 180px;
+  width: 155px;
+  height: 155px;
   place-items: center;
-  border: 1px solid rgba(200, 238, 91, 0.4);
+  border: 1px solid var(--ink);
   border-radius: 50%;
-  background:
-    radial-gradient(circle at 35% 30%, rgba(200, 238, 91, 0.34), transparent 30%),
-    var(--deep-green);
-  box-shadow: 0 30px 90px rgba(9, 47, 37, 0.32);
+  background: var(--paper);
+  box-shadow: none;
   transform: translate(-50%, -50%);
 }
 
 .monogram {
-  color: var(--lime);
-  font-family: "Manrope", sans-serif;
+  color: var(--ink);
+  font-family: "Newsreader", serif;
   font-size: 3.2rem;
   font-weight: 500;
   letter-spacing: -0.08em;
@@ -394,7 +364,7 @@ a {
 
 .orbit {
   position: absolute;
-  inset: 13%;
+  inset: 16%;
   border: 1px solid var(--line);
   border-radius: 50%;
   animation: orbit-spin 28s linear infinite;
@@ -414,54 +384,96 @@ a {
 }
 
 .orbit-two {
-  inset: 1%;
+  inset: 5%;
   border-style: dashed;
   animation-direction: reverse;
   animation-duration: 40s;
 }
 
-.visual-card {
+.source-node {
   position: absolute;
   z-index: 4;
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 3px 12px;
-  width: 205px;
-  padding: 17px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: color-mix(in srgb, var(--surface) 88%, transparent);
-  box-shadow: 0 20px 50px rgba(9, 47, 37, 0.1);
-  backdrop-filter: blur(14px);
-}
-
-.visual-card svg {
-  grid-row: 1 / 3;
-  align-self: center;
-  color: var(--green);
-}
-
-.visual-card span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   color: var(--muted);
-  font-size: 0.59rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
+  font-size: 0.72rem;
 }
 
-.visual-card strong {
-  font-size: 0.86rem;
+.source-node i {
+  width: 16px;
+  height: 16px;
+  border: 4px solid var(--lime);
+  border-radius: 50%;
+  background: var(--ink);
 }
 
-.card-reading {
-  top: 17%;
-  right: -1%;
-  animation: float 5s ease-in-out infinite;
+.source-node::after {
+  position: absolute;
+  z-index: -1;
+  left: 14px;
+  width: 150px;
+  border-top: 1px dashed var(--muted);
+  content: "";
+  transform-origin: left;
 }
 
-.card-gaze {
-  bottom: 15%;
-  left: -2%;
-  animation: float 5s 1.2s ease-in-out infinite;
+.source-a {
+  top: 24%;
+  left: 1%;
+}
+
+.source-a::after {
+  transform: rotate(16deg);
+}
+
+.source-b {
+  top: 49%;
+  left: -3%;
+}
+
+.source-c {
+  bottom: 22%;
+  left: 3%;
+}
+
+.source-c::after {
+  transform: rotate(-15deg);
+}
+
+.reading-lines {
+  position: absolute;
+  right: 0;
+  top: 36%;
+  display: grid;
+  gap: 12px;
+  width: 120px;
+}
+
+.reading-lines span {
+  display: block;
+  height: 2px;
+  background: var(--ink);
+}
+
+.reading-lines span:nth-child(2),
+.reading-lines span:nth-child(5) {
+  width: 72%;
+}
+
+.reading-lines span:nth-child(3),
+.reading-lines span:nth-child(6) {
+  width: 88%;
+}
+
+.reading-lines span:nth-child(2)::after,
+.reading-lines span:nth-child(5)::after {
+  display: block;
+  width: 25px;
+  height: 2px;
+  margin-left: 28px;
+  content: "";
+  background: var(--lime);
 }
 
 .data-dot {
@@ -526,10 +538,10 @@ a {
 .section-heading h2,
 .contact-band h2 {
   margin: 0;
-  font-family: "Manrope", sans-serif;
+  font-family: "Newsreader", serif;
   font-size: clamp(2.6rem, 5vw, 5.4rem);
   font-weight: 500;
-  letter-spacing: -0.065em;
+  letter-spacing: -0.045em;
   line-height: 1;
 }
 
@@ -673,7 +685,7 @@ a {
 .research-card h3 {
   max-width: 250px;
   margin: 28px 0 14px;
-  font-family: "Manrope", sans-serif;
+  font-family: "Newsreader", serif;
   font-size: clamp(1.55rem, 2vw, 2rem);
   font-weight: 600;
   letter-spacing: -0.04em;
@@ -793,7 +805,7 @@ a {
 
 .publication-count strong {
   color: var(--green);
-  font-family: "Manrope", sans-serif;
+  font-family: "Newsreader", serif;
   font-size: 3rem;
   font-weight: 500;
 }
@@ -822,7 +834,7 @@ a {
 .empty-state button {
   padding: 9px 16px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 0;
   color: var(--muted);
   background: transparent;
   font-size: 0.75rem;
@@ -845,7 +857,7 @@ a {
   width: min(330px, 100%);
   padding: 11px 15px;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 0;
   color: var(--muted);
   background: var(--paper);
 }
@@ -873,10 +885,22 @@ a {
   border-top: 1px solid var(--line);
 }
 
+.publication-columns {
+  display: grid;
+  grid-template-columns: 90px minmax(300px, 1.5fr) minmax(150px, 0.65fr) minmax(180px, 0.75fr) 48px;
+  gap: 24px;
+  padding: 0 0 12px;
+  color: var(--muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
 .publication-row {
   display: grid;
-  grid-template-columns: 115px 1fr 55px;
-  gap: 28px;
+  grid-template-columns: 90px minmax(300px, 1.5fr) minmax(150px, 0.65fr) minmax(180px, 0.75fr) 48px;
+  gap: 24px;
   padding: 28px 0;
   border-bottom: 1px solid var(--line);
   animation: row-in 0.4s calc(var(--row-index) * 0.035s) both;
@@ -917,22 +941,27 @@ a {
 .publication-main h3 {
   max-width: 920px;
   margin: 0 0 10px;
-  font-family: "Manrope", sans-serif;
+  font-family: "DM Sans", sans-serif;
   font-size: clamp(1.05rem, 1.5vw, 1.35rem);
   font-weight: 600;
   letter-spacing: -0.025em;
   line-height: 1.45;
 }
 
-.publication-main p {
+.publication-authors,
+.publication-venue {
+  align-self: center;
   margin: 0;
   color: var(--muted);
   font-size: 0.78rem;
   line-height: 1.6;
 }
 
-.publication-main .venue {
+.publication-venue {
   color: var(--green);
+  font-family: "Newsreader", serif;
+  font-size: 0.95rem;
+  font-style: italic;
 }
 
 .publication-arrow {
@@ -980,32 +1009,43 @@ a {
 }
 
 .thesis-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 18px;
+  display: block;
+  border-top: 1px solid var(--line);
 }
 
 .thesis-card {
   position: relative;
-  min-height: 430px;
-  padding: 30px;
-  border: 1px solid var(--line);
-  border-radius: 22px;
-  background:
-    radial-gradient(circle at 90% 10%, rgba(38, 164, 116, 0.12), transparent 28%),
-    var(--surface);
+  display: grid;
+  grid-template-columns: 180px 1fr 220px;
+  gap: 34px;
+  align-items: center;
+  min-height: 0;
+  padding: 28px 0 28px 22px;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  background: transparent;
   transition: 0.35s ease;
 }
 
+.thesis-card::before {
+  position: absolute;
+  top: 20px;
+  bottom: 20px;
+  left: 0;
+  width: 6px;
+  content: "";
+  background: var(--lime);
+}
+
 .thesis-card:hover {
-  border-color: var(--green);
-  transform: translateY(-6px);
-  box-shadow: 0 25px 60px rgba(9, 47, 37, 0.1);
+  padding-left: 32px;
+  background: var(--surface-strong);
 }
 
 .thesis-topline {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  gap: 6px;
   color: var(--muted);
   font-size: 0.68rem;
   font-weight: 700;
@@ -1013,18 +1053,18 @@ a {
   text-transform: uppercase;
 }
 
-.thesis-card > svg {
-  width: 38px;
-  height: 38px;
-  margin-top: 70px;
-  color: var(--green);
+.thesis-topline strong {
+  color: var(--ink);
+  font-family: "Newsreader", serif;
+  font-size: 2.2rem;
+  font-weight: 400;
 }
 
 .thesis-card h3 {
   max-width: 630px;
-  margin: 24px 0 14px;
-  font-family: "Manrope", "Noto Sans TC", sans-serif;
-  font-size: clamp(1.35rem, 2vw, 2rem);
+  margin: 0 0 8px;
+  font-family: "Newsreader", "Noto Serif TC", serif;
+  font-size: clamp(1.15rem, 1.6vw, 1.65rem);
   font-weight: 600;
   letter-spacing: -0.035em;
   line-height: 1.45;
@@ -1039,15 +1079,9 @@ a {
 }
 
 .thesis-school {
-  position: absolute;
-  right: 30px;
-  bottom: 30px;
-  left: 30px;
   display: flex;
   align-items: center;
   gap: 8px;
-  padding-top: 18px;
-  border-top: 1px solid var(--line);
   color: var(--green);
   font-size: 0.72rem;
   font-weight: 600;
@@ -1127,9 +1161,7 @@ footer p:last-child {
 }
 
 .footer-brand > span {
-  width: 32px;
-  height: 32px;
-  font-size: 0.6rem;
+  font-size: 1.8rem;
 }
 
 .reveal {
@@ -1303,10 +1335,6 @@ footer p:last-child {
     font-size: clamp(4rem, 19vw, 6rem);
   }
 
-  .hero-kicker {
-    margin-top: 32px;
-  }
-
   .hero-actions {
     flex-direction: column;
     gap: 20px;
@@ -1321,11 +1349,6 @@ footer p:last-child {
   .visual-center {
     width: 135px;
     height: 135px;
-  }
-
-  .visual-card {
-    width: 180px;
-    padding: 13px;
   }
 
   .section-shell {
@@ -1392,6 +1415,10 @@ footer p:last-child {
     gap: 16px;
   }
 
+  .publication-columns {
+    display: none;
+  }
+
   .publication-meta {
     grid-column: 1 / -1;
     flex-direction: row;
@@ -1401,24 +1428,24 @@ footer p:last-child {
     grid-column: 1;
   }
 
-  .publication-arrow {
-    grid-column: 2;
-    grid-row: 2;
+  .publication-authors,
+  .publication-venue {
+    grid-column: 1;
   }
 
-  .thesis-grid {
-    grid-template-columns: 1fr;
+  .publication-arrow {
+    grid-column: 2;
+    grid-row: 2 / 5;
   }
 
   .thesis-card {
-    min-height: 480px;
-    padding: 24px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 24px 18px 24px 24px;
   }
 
-  .thesis-school {
-    right: 24px;
-    bottom: 24px;
-    left: 24px;
+  .thesis-card:hover {
+    padding-left: 28px;
   }
 
   .contact-band {

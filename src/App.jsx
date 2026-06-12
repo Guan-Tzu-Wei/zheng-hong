@@ -6,11 +6,9 @@ import {
   Check,
   ChevronRight,
   ExternalLink,
-  GraduationCap,
   Menu,
   Microscope,
   Moon,
-  MousePointer2,
   Search,
   Sparkles,
   Sun,
@@ -301,14 +299,9 @@ function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-copy">
-            <div className="status-pill">
-              <span />
-              Exploring how people read, think, and learn
-            </div>
-            <p className="hero-kicker">Educational Psychology Researcher</p>
             <h1>
-              Reading between
-              <span> the lines.</span>
+              Reading
+              <span>between the lines.</span>
             </h1>
             <p className="hero-summary">
               I study the cognitive and affective processes behind learning,
@@ -332,20 +325,17 @@ function App() {
           <div className="hero-visual" aria-label="Abstract reading research visual">
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
-            <div className="visual-card card-reading">
-              <BookOpen size={22} />
-              <span>READING</span>
-              <strong>Multiple texts</strong>
-            </div>
-            <div className="visual-card card-gaze">
-              <MousePointer2 size={22} />
-              <span>GAZE DATA</span>
-              <strong>Eye movement</strong>
-            </div>
+            <div className="source-node source-a"><i />Source A</div>
+            <div className="source-node source-b"><i />Source B</div>
+            <div className="source-node source-c"><i />Source C</div>
             <div className="visual-center">
               <span className="monogram">KG</span>
               <span className="pulse-ring" />
               <span className="pulse-ring ring-delay" />
+            </div>
+            <div className="reading-lines" aria-hidden="true">
+              <span /><span /><span />
+              <span /><span /><span />
             </div>
             <div className="data-dot dot-one" />
             <div className="data-dot dot-two" />
@@ -480,6 +470,13 @@ function App() {
             </label>
           </div>
 
+          <div className="publication-columns" aria-hidden="true">
+            <span>Year / Type</span>
+            <span>Title</span>
+            <span>Authors</span>
+            <span>Venue</span>
+            <span />
+          </div>
           <div className="publication-list" aria-live="polite">
             {filteredPublications.map((publication, index) => (
               <a
@@ -497,9 +494,9 @@ function App() {
                 <div className="publication-main">
                   <span className="topic-tag">{publication.tag}</span>
                   <h3>{publication.title}</h3>
-                  <p>{publication.authors}</p>
-                  <p className="venue">{publication.venue}</p>
                 </div>
+                <p className="publication-authors">{publication.authors}</p>
+                <p className="publication-venue">{publication.venue}</p>
                 <span className="publication-arrow">
                   <ArrowUpRight />
                 </span>
@@ -538,14 +535,15 @@ function App() {
               <article className="thesis-card reveal" key={thesis.degree}>
                 <div className="thesis-topline">
                   <span>{thesis.degree}</span>
-                  <span>{thesis.year}</span>
+                  <strong>{thesis.year}</strong>
                 </div>
-                <GraduationCap />
-                <h3 lang="zh-Hant">{thesis.title}</h3>
-                <p>{thesis.titleEn}</p>
+                <div className="thesis-content">
+                  <h3 lang="zh-Hant">{thesis.title}</h3>
+                  <p>{thesis.titleEn}</p>
+                </div>
                 <div className="thesis-school">
-                  <Check size={15} />
-                  {thesis.school}
+                  <Check size={14} />
+                  <span>{thesis.school}</span>
                 </div>
               </article>
             ))}
